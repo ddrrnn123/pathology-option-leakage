@@ -1,6 +1,6 @@
-# When Pathology Agents See the Options
+# Pathology Agents Don't Always Describe What They See: Option Leakage in Two-Stage Diagnostic Processes
 
-Code and outputs for measuring option leakage in two-stage (image model -> decision model) pathology agents (under review at MIDL 2027).
+Code and outputs for measuring option leakage in two-stage (image model → decision model) pathology agents (under review at MIDL 2027).
 
 ## Install
 
