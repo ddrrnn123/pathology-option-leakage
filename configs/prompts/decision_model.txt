@@ -1,0 +1,10 @@
+You are given a question about a pathology image, which you cannot see, and evidence about the image from an image analyst.
+
+Question: {q}
+Choices:
+{c}
+
+Evidence:
+{e}
+
+Answer with the letter of the correct choice only.

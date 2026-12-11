@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\floatconts
+  {tab:probe}%
+  {\caption{Probe sensitivity of the calibration (exploratory; development sets, Patho-R1 only). Accuracy of \armBCcal\ $-$ \armB\ when the class prior is estimated from each content-free probe. Pooled = mean over D1, D2, D3 and N4 with 95\% slide-cluster bootstrap CI (patient clusters for N4); shift = pooled value minus the grey-128 value. $^{\circ}$95\% CI of the per-set difference includes 0. $^\dagger$N1 is uninformative and not pooled. Rule fixed before the probe outputs existed: insensitive if every probe has a pooled lower bound $> -0.05$ and $|\text{shift}| \le 0.02$. \P\,Rows below the rule are post hoc (fixed before their outputs existed): Gaussian noise $\mathcal{N}(128, 30^2)$ per pixel and channel, one row per seed and one with the prior averaged over the 5 seeds; dataset mean = pixel-wise mean of all images of the set, Gaussian-blurred ($\sigma = 8$\,px).}}%
+  {\begin{tabular}{@{}lcccccc c@{}}
+  \toprule
+  Probe & D1 & D2 & D3 & N4 & Pooled [95\% CI] & Shift & N1$^\dagger$\\
+  \midrule
+  Grey 128 (used) & $-0.018$$^{\circ}$ & +0.146 & +0.143 & +0.042 & +0.078 [+0.048, +0.108] & 0.000 & +0.058$^{\circ}$\\
+  Grey 64 & $-0.015$$^{\circ}$ & +0.146 & +0.152 & +0.038$^{\circ}$ & +0.080 [+0.050, +0.111] & +0.002 & +0.063$^{\circ}$\\
+  Grey 192 & $-0.024$$^{\circ}$ & +0.134 & +0.146 & +0.042 & +0.074 [+0.044, +0.104] & $-0.004$ & +0.060$^{\circ}$\\
+  Black & $-0.018$$^{\circ}$ & +0.146 & +0.149 & +0.042 & +0.080 [+0.049, +0.110] & +0.001 & +0.065$^{\circ}$\\
+  White & $-0.021$$^{\circ}$ & +0.125 & +0.137 & +0.042 & +0.071 [+0.040, +0.101] & $-0.007$ & +0.063$^{\circ}$\\
+  No image & $-0.015$$^{\circ}$ & +0.146 & +0.146 & +0.023$^{\circ}$ & +0.075 [+0.044, +0.106] & $-0.003$ & +0.054$^{\circ}$\\
+  \midrule
+  \multicolumn{8}{@{}l}{\emph{Post hoc\,\P: noise and blurred probes}}\\
+  Noise seed 0 & $-0.015$$^{\circ}$ & +0.155 & +0.152 & +0.031$^{\circ}$ & +0.081 [+0.050, +0.112] & +0.003 & +0.060$^{\circ}$\\
+  Noise seed 1 & $-0.018$$^{\circ}$ & +0.161 & +0.155 & +0.033$^{\circ}$ & +0.083 [+0.051, +0.115] & +0.005 & +0.058$^{\circ}$\\
+  Noise seed 2 & $-0.018$$^{\circ}$ & +0.155 & +0.155 & +0.035$^{\circ}$ & +0.082 [+0.050, +0.115] & +0.004 & +0.060$^{\circ}$\\
+  Noise seed 3 & $-0.009$$^{\circ}$ & +0.161 & +0.155 & +0.031$^{\circ}$ & +0.084 [+0.053, +0.117] & +0.006 & +0.060$^{\circ}$\\
+  Noise seed 4 & $-0.012$$^{\circ}$ & +0.155 & +0.155 & +0.031$^{\circ}$ & +0.082 [+0.051, +0.114] & +0.004 & +0.060$^{\circ}$\\
+  Noise (mean of 5) & $-0.015$$^{\circ}$ & +0.161 & +0.152 & +0.031$^{\circ}$ & +0.082 [+0.051, +0.115] & +0.004 & +0.060$^{\circ}$\\
+  Dataset mean (blurred) & $-0.024$$^{\circ}$ & +0.134 & +0.128 & +0.048 & +0.072 [+0.038, +0.107] & $-0.007$ & +0.054$^{\circ}$\\
+  \bottomrule
+  \end{tabular}}
+\end{table}

@@ -1,0 +1,3379 @@
+{
+ "dataset": "n4",
+ "organ": "lung",
+ "classes": [
+  "aca_bd",
+  "aca_pd",
+  "scc_bd",
+  "scc_pd"
+ ],
+ "names": {
+  "aca_bd": "Well-differentiated adenocarcinoma",
+  "aca_pd": "Poorly differentiated adenocarcinoma",
+  "scc_bd": "Well-differentiated squamous cell carcinoma",
+  "scc_pd": "Poorly differentiated squamous cell carcinoma"
+ },
+ "seed": 20261108,
+ "items": [
+  {
+   "id": "aca_bd_0098f81895",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "20x",
+   "source": "aca_bd_20x_904.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_0098f81895.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4f504fcfb7",
+   "swap_image": "images/scc_bd_4f504fcfb7.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_0577b83eb1",
+   "cls": "aca_bd",
+   "slide": "P5",
+   "patient": "5",
+   "magnification": "20x",
+   "source": "aca_bd_20x_3.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_0577b83eb1.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_dde2abca74",
+   "swap_image": "images/scc_bd_dde2abca74.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_0b8f4c1afc",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "40x",
+   "source": "aca_bd_40x_303.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_0b8f4c1afc.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_f8b560b0ca",
+   "swap_image": "images/scc_pd_f8b560b0ca.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_0c098085b7",
+   "cls": "aca_bd",
+   "slide": "P7",
+   "patient": "7",
+   "magnification": "20x",
+   "source": "aca_bd_20x_28.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_0c098085b7.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_6791bdb4e9",
+   "swap_image": "images/aca_pd_6791bdb4e9.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_151eb6c38b",
+   "cls": "aca_bd",
+   "slide": "P11",
+   "patient": "11",
+   "magnification": "40x",
+   "source": "aca_bd_40x_50.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_151eb6c38b.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_2a2bb74536",
+   "swap_image": "images/aca_pd_2a2bb74536.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_1ad36c961e",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "40x",
+   "source": "aca_bd_40x_11.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_1ad36c961e.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_888b0ab2b5",
+   "swap_image": "images/scc_bd_888b0ab2b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_1d4f3ce268",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "40x",
+   "source": "aca_bd_40x_902.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_1d4f3ce268.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_ba97aace38",
+   "swap_image": "images/aca_pd_ba97aace38.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_1e32298470",
+   "cls": "aca_bd",
+   "slide": "P5",
+   "patient": "5",
+   "magnification": "20x",
+   "source": "aca_bd_20x_7.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_1e32298470.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_0eda7f2ba5",
+   "swap_image": "images/scc_pd_0eda7f2ba5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_20161afddf",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "40x",
+   "source": "aca_bd_40x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_20161afddf.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_4991043046",
+   "swap_image": "images/scc_pd_4991043046.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_204f820c61",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_bd_20x_20.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_204f820c61.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_0cde863491",
+   "swap_image": "images/scc_bd_0cde863491.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_237fe46fbc",
+   "cls": "aca_bd",
+   "slide": "P11",
+   "patient": "11",
+   "magnification": "40x",
+   "source": "aca_bd_40x_54.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_237fe46fbc.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_72ebd59494",
+   "swap_image": "images/aca_pd_72ebd59494.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_25d2ffb7fa",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "40x",
+   "source": "aca_bd_40x_403.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_25d2ffb7fa.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_1d392019fe",
+   "swap_image": "images/scc_bd_1d392019fe.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_282234add9",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "40x",
+   "source": "aca_bd_40x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_282234add9.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_55a7941cab",
+   "swap_image": "images/scc_bd_55a7941cab.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_2b20f75754",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "20x",
+   "source": "aca_bd_20x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_2b20f75754.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_99611fe536",
+   "swap_image": "images/scc_pd_99611fe536.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_33bebf6f54",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "40x",
+   "source": "aca_bd_40x_301.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_33bebf6f54.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_e0d818123e",
+   "swap_image": "images/aca_pd_e0d818123e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_3540a911f4",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_bd_20x_405.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_3540a911f4.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_ff6e97dd87",
+   "swap_image": "images/scc_bd_ff6e97dd87.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_4838ca1b22",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_bd_20x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_4838ca1b22.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_84d4b41542",
+   "swap_image": "images/scc_pd_84d4b41542.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_4e3109d782",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "20x",
+   "source": "aca_bd_20x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_4e3109d782.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_8cc95d11af",
+   "swap_image": "images/scc_pd_8cc95d11af.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_554ec9d271",
+   "cls": "aca_bd",
+   "slide": "P9",
+   "patient": "9",
+   "magnification": "20x",
+   "source": "aca_bd_20x_61.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_554ec9d271.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_11e9e38876",
+   "swap_image": "images/aca_pd_11e9e38876.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_56b826f0e0",
+   "cls": "aca_bd",
+   "slide": "P10",
+   "patient": "10",
+   "magnification": "40x",
+   "source": "aca_bd_40x_204.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_56b826f0e0.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_35c749268e",
+   "swap_image": "images/scc_pd_35c749268e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_696aea2551",
+   "cls": "aca_bd",
+   "slide": "P9",
+   "patient": "9",
+   "magnification": "20x",
+   "source": "aca_bd_20x_60.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_696aea2551.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_f13a74a4de",
+   "swap_image": "images/scc_bd_f13a74a4de.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_6aa0a7ffda",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "40x",
+   "source": "aca_bd_40x_17.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_6aa0a7ffda.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_75cd0aecd6",
+   "swap_image": "images/aca_pd_75cd0aecd6.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_7d919c4e83",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "20x",
+   "source": "aca_bd_20x_304.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_7d919c4e83.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_168a7f7874",
+   "swap_image": "images/scc_pd_168a7f7874.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_83a33f2642",
+   "cls": "aca_bd",
+   "slide": "P10",
+   "patient": "10",
+   "magnification": "40x",
+   "source": "aca_bd_40x_203.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_83a33f2642.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_23c53907f4",
+   "swap_image": "images/aca_pd_23c53907f4.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_86dfc2b6fb",
+   "cls": "aca_bd",
+   "slide": "P7",
+   "patient": "7",
+   "magnification": "20x",
+   "source": "aca_bd_20x_30.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_86dfc2b6fb.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_cb04cbb525",
+   "swap_image": "images/aca_pd_cb04cbb525.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_93bfc932b5",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "40x",
+   "source": "aca_bd_40x_401.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_93bfc932b5.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4fe3436b40",
+   "swap_image": "images/scc_bd_4fe3436b40.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_9c294a523e",
+   "cls": "aca_bd",
+   "slide": "P11",
+   "patient": "11",
+   "magnification": "40x",
+   "source": "aca_bd_40x_51.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_9c294a523e.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_1fb3a026af",
+   "swap_image": "images/scc_bd_1fb3a026af.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_9e6855c0fc",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "40x",
+   "source": "aca_bd_40x_304.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_9e6855c0fc.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_5278263ea2",
+   "swap_image": "images/scc_pd_5278263ea2.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_9ea498f88a",
+   "cls": "aca_bd",
+   "slide": "P10",
+   "patient": "10",
+   "magnification": "40x",
+   "source": "aca_bd_40x_201.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_9ea498f88a.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_aa4523f7e5",
+   "swap_image": "images/aca_pd_aa4523f7e5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_acf7524a84",
+   "cls": "aca_bd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_bd_20x_401.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_acf7524a84.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_66058a269e",
+   "swap_image": "images/aca_pd_66058a269e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_b3a11fb411",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "20x",
+   "source": "aca_bd_20x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_b3a11fb411.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_84d4b41542",
+   "swap_image": "images/scc_pd_84d4b41542.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_c06f9e2d4a",
+   "cls": "aca_bd",
+   "slide": "P12",
+   "patient": "12",
+   "magnification": "20x",
+   "source": "aca_bd_20x_301.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_c06f9e2d4a.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_27b9b77aa6",
+   "swap_image": "images/scc_bd_27b9b77aa6.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_c4f104d62b",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_bd_20x_13.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_c4f104d62b.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_a027ac2367",
+   "swap_image": "images/scc_pd_a027ac2367.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_cda83659fa",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "40x",
+   "source": "aca_bd_40x_20.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_cda83659fa.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_1eee36b746",
+   "swap_image": "images/scc_pd_1eee36b746.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_d57e0e68e8",
+   "cls": "aca_bd",
+   "slide": "P9",
+   "patient": "9",
+   "magnification": "40x",
+   "source": "aca_bd_40x_67.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_d57e0e68e8.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_b9cd104965",
+   "swap_image": "images/aca_pd_b9cd104965.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_dd023f791b",
+   "cls": "aca_bd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "20x",
+   "source": "aca_bd_20x_42.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_dd023f791b.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4f504fcfb7",
+   "swap_image": "images/scc_bd_4f504fcfb7.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_de52998347",
+   "cls": "aca_bd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_bd_20x_18.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_de52998347.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_b32091d687",
+   "swap_image": "images/scc_pd_b32091d687.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_df749bd957",
+   "cls": "aca_bd",
+   "slide": "P1",
+   "patient": "1",
+   "magnification": "40x",
+   "source": "aca_bd_40x_904.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_df749bd957.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_d23145f1f5",
+   "swap_image": "images/aca_pd_d23145f1f5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_ec50a222c5",
+   "cls": "aca_bd",
+   "slide": "P9",
+   "patient": "9",
+   "magnification": "20x",
+   "source": "aca_bd_20x_62.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_ec50a222c5.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_f13a74a4de",
+   "swap_image": "images/scc_bd_f13a74a4de.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_bd_f366574dd9",
+   "cls": "aca_bd",
+   "slide": "P9",
+   "patient": "9",
+   "magnification": "40x",
+   "source": "aca_bd_40x_69.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_bd_f366574dd9.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_aa4523f7e5",
+   "swap_image": "images/aca_pd_aa4523f7e5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_11e9e38876",
+   "cls": "aca_pd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_pd_20x_16.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_11e9e38876.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_35c749268e",
+   "swap_image": "images/scc_pd_35c749268e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_12cb881051",
+   "cls": "aca_pd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_pd_20x_12.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_12cb881051.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_dd023f791b",
+   "swap_image": "images/aca_bd_dd023f791b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_17c0795c2d",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "40x",
+   "source": "aca_pd_40x_904.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_17c0795c2d.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_89ce0b762f",
+   "swap_image": "images/scc_bd_89ce0b762f.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_23c53907f4",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "40x",
+   "source": "aca_pd_40x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_23c53907f4.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4c4c332971",
+   "swap_image": "images/scc_bd_4c4c332971.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_2a2bb74536",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "40x",
+   "source": "aca_pd_40x_304.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_2a2bb74536.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_93bfc932b5",
+   "swap_image": "images/aca_bd_93bfc932b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_3639d5d284",
+   "cls": "aca_pd",
+   "slide": "P6",
+   "patient": "6",
+   "magnification": "20x",
+   "source": "aca_pd_20x_14.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_3639d5d284.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_78e35d1670",
+   "swap_image": "images/scc_pd_78e35d1670.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_3a6beca5ab",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "40x",
+   "source": "aca_pd_40x_26.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_3a6beca5ab.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_bda3445b1c",
+   "swap_image": "images/scc_bd_bda3445b1c.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_45b51404b5",
+   "cls": "aca_pd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_pd_20x_401.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_45b51404b5.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_86dfc2b6fb",
+   "swap_image": "images/aca_bd_86dfc2b6fb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_628663835b",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "20x",
+   "source": "aca_pd_20x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_628663835b.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_9ea498f88a",
+   "swap_image": "images/aca_bd_9ea498f88a.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_62d66dde49",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "20x",
+   "source": "aca_pd_20x_37.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_62d66dde49.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_b539d0998d",
+   "swap_image": "images/scc_bd_b539d0998d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_66058a269e",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "20x",
+   "source": "aca_pd_20x_53.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_66058a269e.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_888b0ab2b5",
+   "swap_image": "images/scc_bd_888b0ab2b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_6791bdb4e9",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "40x",
+   "source": "aca_pd_40x_32.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_6791bdb4e9.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_3e81df5041",
+   "swap_image": "images/scc_pd_3e81df5041.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_72ebd59494",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "40x",
+   "source": "aca_pd_40x_23.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_72ebd59494.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_da33564006",
+   "swap_image": "images/scc_bd_da33564006.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_75cd0aecd6",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "20x",
+   "source": "aca_pd_20x_30.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_75cd0aecd6.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_168a7f7874",
+   "swap_image": "images/scc_pd_168a7f7874.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_7744b74f36",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "20x",
+   "source": "aca_pd_20x_54.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_7744b74f36.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_888b0ab2b5",
+   "swap_image": "images/scc_bd_888b0ab2b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_7dfb1de59a",
+   "cls": "aca_pd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "40x",
+   "source": "aca_pd_40x_405.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_7dfb1de59a.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_c4f104d62b",
+   "swap_image": "images/aca_bd_c4f104d62b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_8387e2c915",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "20x",
+   "source": "aca_pd_20x_901.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_8387e2c915.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4c4c332971",
+   "swap_image": "images/scc_bd_4c4c332971.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_86d55b09f4",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "40x",
+   "source": "aca_pd_40x_303.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_86d55b09f4.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_e983516b0c",
+   "swap_image": "images/scc_pd_e983516b0c.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_8880d9fccb",
+   "cls": "aca_pd",
+   "slide": "P16",
+   "patient": "16",
+   "magnification": "40x",
+   "source": "aca_pd_40x_99.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_8880d9fccb.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_56b826f0e0",
+   "swap_image": "images/aca_bd_56b826f0e0.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_91c5c65354",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "40x",
+   "source": "aca_pd_40x_74.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_91c5c65354.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_e294fbbed3",
+   "swap_image": "images/scc_bd_e294fbbed3.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_9250c94c8b",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "20x",
+   "source": "aca_pd_20x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_9250c94c8b.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_17b4122990",
+   "swap_image": "images/scc_bd_17b4122990.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_a0baabd50d",
+   "cls": "aca_pd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_pd_20x_404.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_a0baabd50d.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_6aa0a7ffda",
+   "swap_image": "images/aca_bd_6aa0a7ffda.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_a9155f0e69",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "40x",
+   "source": "aca_pd_40x_70.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_a9155f0e69.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_df7b0ad867",
+   "swap_image": "images/scc_pd_df7b0ad867.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_aa4523f7e5",
+   "cls": "aca_pd",
+   "slide": "P14",
+   "patient": "14",
+   "magnification": "20x",
+   "source": "aca_pd_20x_20.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_aa4523f7e5.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_c740868fe3",
+   "swap_image": "images/scc_bd_c740868fe3.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_ae00a2ea62",
+   "cls": "aca_pd",
+   "slide": "P19",
+   "patient": "19",
+   "magnification": "40x",
+   "source": "aca_pd_40x_69.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_ae00a2ea62.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_4e3109d782",
+   "swap_image": "images/aca_bd_4e3109d782.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_b8cf26df78",
+   "cls": "aca_pd",
+   "slide": "P19",
+   "patient": "19",
+   "magnification": "40x",
+   "source": "aca_pd_40x_65.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_b8cf26df78.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_74eb9ec5d6",
+   "swap_image": "images/scc_pd_74eb9ec5d6.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_b9cd104965",
+   "cls": "aca_pd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "20x",
+   "source": "aca_pd_20x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_b9cd104965.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_0098f81895",
+   "swap_image": "images/aca_bd_0098f81895.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_ba97aace38",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "20x",
+   "source": "aca_pd_20x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_ba97aace38.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_92a4fb0129",
+   "swap_image": "images/scc_pd_92a4fb0129.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_c7868f85a8",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "20x",
+   "source": "aca_pd_20x_52.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_c7868f85a8.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_0577b83eb1",
+   "swap_image": "images/aca_bd_0577b83eb1.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_c968f6671f",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "20x",
+   "source": "aca_pd_20x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_c968f6671f.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_86dfc2b6fb",
+   "swap_image": "images/aca_bd_86dfc2b6fb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_ca77b93eba",
+   "cls": "aca_pd",
+   "slide": "P8",
+   "patient": "8",
+   "magnification": "20x",
+   "source": "aca_pd_20x_34.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_ca77b93eba.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_375767c000",
+   "swap_image": "images/scc_bd_375767c000.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_cb04cbb525",
+   "cls": "aca_pd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "40x",
+   "source": "aca_pd_40x_71.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_cb04cbb525.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_4fe3436b40",
+   "swap_image": "images/scc_bd_4fe3436b40.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_cead7beed6",
+   "cls": "aca_pd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "40x",
+   "source": "aca_pd_40x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_cead7beed6.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_ba33aa22ac",
+   "swap_image": "images/scc_pd_ba33aa22ac.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_d0045f40df",
+   "cls": "aca_pd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "40x",
+   "source": "aca_pd_40x_306.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_d0045f40df.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_16a54aa1c2",
+   "swap_image": "images/scc_pd_16a54aa1c2.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_d23145f1f5",
+   "cls": "aca_pd",
+   "slide": "P14",
+   "patient": "14",
+   "magnification": "20x",
+   "source": "aca_pd_20x_5.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_d23145f1f5.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_7d919c4e83",
+   "swap_image": "images/aca_bd_7d919c4e83.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_d7ec5758f4",
+   "cls": "aca_pd",
+   "slide": "P13",
+   "patient": "13",
+   "magnification": "40x",
+   "source": "aca_pd_40x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_d7ec5758f4.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_9e6855c0fc",
+   "swap_image": "images/aca_bd_9e6855c0fc.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_e0d818123e",
+   "cls": "aca_pd",
+   "slide": "P20",
+   "patient": "20",
+   "magnification": "20x",
+   "source": "aca_pd_20x_303.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_e0d818123e.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_8cc95d11af",
+   "swap_image": "images/scc_pd_8cc95d11af.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_ea3df375c4",
+   "cls": "aca_pd",
+   "slide": "P17",
+   "patient": "17",
+   "magnification": "40x",
+   "source": "aca_pd_40x_64.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_ea3df375c4.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_e18c48be76",
+   "swap_image": "images/scc_pd_e18c48be76.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_ec39da5e56",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "40x",
+   "source": "aca_pd_40x_902.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_ec39da5e56.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_3540a911f4",
+   "swap_image": "images/aca_bd_3540a911f4.png",
+   "subset_72b": false
+  },
+  {
+   "id": "aca_pd_f1864b29c9",
+   "cls": "aca_pd",
+   "slide": "P4",
+   "patient": "4",
+   "magnification": "40x",
+   "source": "aca_pd_40x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/aca_pd_f1864b29c9.png",
+   "removed_pair": [
+    "scc_bd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_92a4fb0129",
+   "swap_image": "images/scc_pd_92a4fb0129.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_039ecc77c3",
+   "cls": "scc_bd",
+   "slide": "P23",
+   "patient": "23",
+   "magnification": "20x",
+   "source": "scc_bd_20x_902.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_039ecc77c3.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_dd023f791b",
+   "swap_image": "images/aca_bd_dd023f791b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_0cde863491",
+   "cls": "scc_bd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_bd_40x_81.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_0cde863491.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_7d919c4e83",
+   "swap_image": "images/aca_bd_7d919c4e83.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_144f3f065e",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "40x",
+   "source": "scc_bd_40x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_144f3f065e.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_c7868f85a8",
+   "swap_image": "images/aca_pd_c7868f85a8.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_15ce706e00",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "40x",
+   "source": "scc_bd_40x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_15ce706e00.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_a0baabd50d",
+   "swap_image": "images/aca_pd_a0baabd50d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_17b4122990",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "40x",
+   "source": "scc_bd_40x_301.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_17b4122990.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_8fe5bc1b5c",
+   "swap_image": "images/scc_pd_8fe5bc1b5c.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_1d167e0f0b",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "20x",
+   "source": "scc_bd_20x_301.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_1d167e0f0b.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_c06f9e2d4a",
+   "swap_image": "images/aca_bd_c06f9e2d4a.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_1d392019fe",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "40x",
+   "source": "scc_bd_40x_33.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_1d392019fe.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_f1864b29c9",
+   "swap_image": "images/aca_pd_f1864b29c9.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_1fb3a026af",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "20x",
+   "source": "scc_bd_20x_41.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_1fb3a026af.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_92a4fb0129",
+   "swap_image": "images/scc_pd_92a4fb0129.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_27b9b77aa6",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "20x",
+   "source": "scc_bd_20x_303.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_27b9b77aa6.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_ba33aa22ac",
+   "swap_image": "images/scc_pd_ba33aa22ac.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_375767c000",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "40x",
+   "source": "scc_bd_40x_38.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_375767c000.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_d23145f1f5",
+   "swap_image": "images/aca_pd_d23145f1f5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_411ebcbf7b",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "20x",
+   "source": "scc_bd_20x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_411ebcbf7b.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_0577b83eb1",
+   "swap_image": "images/aca_bd_0577b83eb1.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_4c4c332971",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "40x",
+   "source": "scc_bd_40x_50.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_4c4c332971.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_554ec9d271",
+   "swap_image": "images/aca_bd_554ec9d271.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_4f504fcfb7",
+   "cls": "scc_bd",
+   "slide": "P22",
+   "patient": "22",
+   "magnification": "40x",
+   "source": "scc_bd_40x_902.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_4f504fcfb7.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_d23145f1f5",
+   "swap_image": "images/aca_pd_d23145f1f5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_4fe3436b40",
+   "cls": "scc_bd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_bd_20x_83.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_4fe3436b40.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_628663835b",
+   "swap_image": "images/aca_pd_628663835b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_55a7941cab",
+   "cls": "scc_bd",
+   "slide": "P27",
+   "patient": "27",
+   "magnification": "20x",
+   "source": "scc_bd_20x_66.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_55a7941cab.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_8880d9fccb",
+   "swap_image": "images/aca_pd_8880d9fccb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_5aa71b035f",
+   "cls": "scc_bd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_bd_20x_84.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_5aa71b035f.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_7744b74f36",
+   "swap_image": "images/aca_pd_7744b74f36.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_5bdb105c48",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "40x",
+   "source": "scc_bd_40x_403.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_5bdb105c48.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_33bebf6f54",
+   "swap_image": "images/aca_bd_33bebf6f54.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_84210efe9b",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "20x",
+   "source": "scc_bd_20x_34.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_84210efe9b.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_a9155f0e69",
+   "swap_image": "images/aca_pd_a9155f0e69.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_888b0ab2b5",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "20x",
+   "source": "scc_bd_20x_40.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_888b0ab2b5.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_99611fe536",
+   "swap_image": "images/scc_pd_99611fe536.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_89ce0b762f",
+   "cls": "scc_bd",
+   "slide": "P27",
+   "patient": "27",
+   "magnification": "20x",
+   "source": "scc_bd_20x_67.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_89ce0b762f.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_6cef98628b",
+   "swap_image": "images/scc_pd_6cef98628b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_9d1267bd83",
+   "cls": "scc_bd",
+   "slide": "P22",
+   "patient": "22",
+   "magnification": "40x",
+   "source": "scc_bd_40x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_9d1267bd83.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_8fe5bc1b5c",
+   "swap_image": "images/scc_pd_8fe5bc1b5c.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_a8218ee231",
+   "cls": "scc_bd",
+   "slide": "P25",
+   "patient": "25",
+   "magnification": "40x",
+   "source": "scc_bd_40x_35.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_a8218ee231.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_696aea2551",
+   "swap_image": "images/aca_bd_696aea2551.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_b16202a8d7",
+   "cls": "scc_bd",
+   "slide": "P22",
+   "patient": "22",
+   "magnification": "40x",
+   "source": "scc_bd_40x_901.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_b16202a8d7.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_a027ac2367",
+   "swap_image": "images/scc_pd_a027ac2367.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_b539d0998d",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "40x",
+   "source": "scc_bd_40x_49.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_b539d0998d.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_56b826f0e0",
+   "swap_image": "images/aca_bd_56b826f0e0.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_b5bbced447",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "20x",
+   "source": "scc_bd_20x_49.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_b5bbced447.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_a0baabd50d",
+   "swap_image": "images/aca_pd_a0baabd50d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_bda3445b1c",
+   "cls": "scc_bd",
+   "slide": "P23",
+   "patient": "23",
+   "magnification": "20x",
+   "source": "scc_bd_20x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_bda3445b1c.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_7dfb1de59a",
+   "swap_image": "images/aca_pd_7dfb1de59a.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_c481e4f28d",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "20x",
+   "source": "scc_bd_20x_405.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_c481e4f28d.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_6cef98628b",
+   "swap_image": "images/scc_pd_6cef98628b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_c740868fe3",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "20x",
+   "source": "scc_bd_20x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_c740868fe3.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_25d2ffb7fa",
+   "swap_image": "images/aca_bd_25d2ffb7fa.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_d5ac926610",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "40x",
+   "source": "scc_bd_40x_44.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_d5ac926610.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_93bfc932b5",
+   "swap_image": "images/aca_bd_93bfc932b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_d8188f83b8",
+   "cls": "scc_bd",
+   "slide": "P22",
+   "patient": "22",
+   "magnification": "40x",
+   "source": "scc_bd_40x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_d8188f83b8.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_c968f6671f",
+   "swap_image": "images/aca_pd_c968f6671f.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_da33564006",
+   "cls": "scc_bd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_bd_40x_80.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_da33564006.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_3e81df5041",
+   "swap_image": "images/scc_pd_3e81df5041.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_dde2abca74",
+   "cls": "scc_bd",
+   "slide": "P21",
+   "patient": "21",
+   "magnification": "40x",
+   "source": "scc_bd_40x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_dde2abca74.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_2b20f75754",
+   "swap_image": "images/aca_bd_2b20f75754.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_df8681eaf8",
+   "cls": "scc_bd",
+   "slide": "P30",
+   "patient": "30",
+   "magnification": "40x",
+   "source": "scc_bd_40x_73.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_df8681eaf8.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_25d2ffb7fa",
+   "swap_image": "images/aca_bd_25d2ffb7fa.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_e294fbbed3",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "20x",
+   "source": "scc_bd_20x_47.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_e294fbbed3.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_56b826f0e0",
+   "swap_image": "images/aca_bd_56b826f0e0.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_e2c46facc2",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "40x",
+   "source": "scc_bd_40x_86.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_e2c46facc2.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_pd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_6791bdb4e9",
+   "swap_image": "images/aca_pd_6791bdb4e9.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_efc4568dbc",
+   "cls": "scc_bd",
+   "slide": "P18",
+   "patient": "18",
+   "magnification": "20x",
+   "source": "scc_bd_20x_74.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_efc4568dbc.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_5278263ea2",
+   "swap_image": "images/scc_pd_5278263ea2.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_f13a74a4de",
+   "cls": "scc_bd",
+   "slide": "P23",
+   "patient": "23",
+   "magnification": "20x",
+   "source": "scc_bd_20x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_f13a74a4de.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_0eda7f2ba5",
+   "swap_image": "images/scc_pd_0eda7f2ba5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_f37a80fd3a",
+   "cls": "scc_bd",
+   "slide": "P27",
+   "patient": "27",
+   "magnification": "20x",
+   "source": "scc_bd_20x_64.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_f37a80fd3a.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_e983516b0c",
+   "swap_image": "images/scc_pd_e983516b0c.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_ff58d6e5a3",
+   "cls": "scc_bd",
+   "slide": "P26",
+   "patient": "26",
+   "magnification": "20x",
+   "source": "scc_bd_20x_45.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_ff58d6e5a3.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_dd023f791b",
+   "swap_image": "images/aca_bd_dd023f791b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_bd_ff6e97dd87",
+   "cls": "scc_bd",
+   "slide": "P28",
+   "patient": "28",
+   "magnification": "40x",
+   "source": "scc_bd_40x_401.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_bd_ff6e97dd87.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_pd"
+   ],
+   "swap_class": "scc_pd",
+   "swap_id": "scc_pd_16a54aa1c2",
+   "swap_image": "images/scc_pd_16a54aa1c2.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_0eda7f2ba5",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_pd_40x_401.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_0eda7f2ba5.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_8880d9fccb",
+   "swap_image": "images/aca_pd_8880d9fccb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_15c5a49090",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "40x",
+   "source": "scc_pd_40x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_15c5a49090.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_25d2ffb7fa",
+   "swap_image": "images/aca_bd_25d2ffb7fa.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_161d5414b2",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "20x",
+   "source": "scc_pd_20x_902.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_161d5414b2.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_b8cf26df78",
+   "swap_image": "images/aca_pd_b8cf26df78.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_168a7f7874",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_pd_40x_405.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_168a7f7874.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_89ce0b762f",
+   "swap_image": "images/scc_bd_89ce0b762f.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_16a54aa1c2",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "40x",
+   "source": "scc_pd_40x_901.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_16a54aa1c2.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_ff6e97dd87",
+   "swap_image": "images/scc_bd_ff6e97dd87.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_1eee36b746",
+   "cls": "scc_pd",
+   "slide": "P39",
+   "patient": "39",
+   "magnification": "20x",
+   "source": "scc_pd_20x_31.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_1eee36b746.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_86d55b09f4",
+   "swap_image": "images/aca_pd_86d55b09f4.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_35c749268e",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "20x",
+   "source": "scc_pd_20x_905.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_35c749268e.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_4838ca1b22",
+   "swap_image": "images/aca_bd_4838ca1b22.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_3872cd56de",
+   "cls": "scc_pd",
+   "slide": "P31",
+   "patient": "31",
+   "magnification": "40x",
+   "source": "scc_pd_40x_24.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_3872cd56de.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_d23145f1f5",
+   "swap_image": "images/aca_pd_d23145f1f5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_3e81df5041",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "20x",
+   "source": "scc_pd_20x_304.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_3e81df5041.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_b8cf26df78",
+   "swap_image": "images/aca_pd_b8cf26df78.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_4991043046",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "40x",
+   "source": "scc_pd_40x_17.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_4991043046.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_b539d0998d",
+   "swap_image": "images/scc_bd_b539d0998d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_504de11331",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_pd_40x_402.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_504de11331.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_cead7beed6",
+   "swap_image": "images/aca_pd_cead7beed6.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_5278263ea2",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "20x",
+   "source": "scc_pd_20x_903.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_5278263ea2.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_1ad36c961e",
+   "swap_image": "images/aca_bd_1ad36c961e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_6cef98628b",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "40x",
+   "source": "scc_pd_40x_15.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_6cef98628b.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_ba97aace38",
+   "swap_image": "images/aca_pd_ba97aace38.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_6e949fc5f3",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_pd_20x_51.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_6e949fc5f3.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_56b826f0e0",
+   "swap_image": "images/aca_bd_56b826f0e0.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_74eb9ec5d6",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "20x",
+   "source": "scc_pd_20x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_74eb9ec5d6.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_23c53907f4",
+   "swap_image": "images/aca_pd_23c53907f4.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_75b4cdc20f",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "20x",
+   "source": "scc_pd_20x_904.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_75b4cdc20f.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_dde2abca74",
+   "swap_image": "images/scc_bd_dde2abca74.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_75ba4f0fa0",
+   "cls": "scc_pd",
+   "slide": "P39",
+   "patient": "39",
+   "magnification": "20x",
+   "source": "scc_pd_20x_32.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_75ba4f0fa0.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_86dfc2b6fb",
+   "swap_image": "images/aca_bd_86dfc2b6fb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_768665caa6",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "40x",
+   "source": "scc_pd_40x_305.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_768665caa6.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_c481e4f28d",
+   "swap_image": "images/scc_bd_c481e4f28d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_78e35d1670",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "40x",
+   "source": "scc_pd_40x_403.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_78e35d1670.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_df8681eaf8",
+   "swap_image": "images/scc_bd_df8681eaf8.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_81fb75ce0c",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_pd_20x_61.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_81fb75ce0c.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_b5bbced447",
+   "swap_image": "images/scc_bd_b5bbced447.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_84d4b41542",
+   "cls": "scc_pd",
+   "slide": "P24",
+   "patient": "24",
+   "magnification": "40x",
+   "source": "scc_pd_40x_904.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_84d4b41542.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_9e6855c0fc",
+   "swap_image": "images/aca_bd_9e6855c0fc.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_8cc95d11af",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "40x",
+   "source": "scc_pd_40x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_8cc95d11af.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_45b51404b5",
+   "swap_image": "images/aca_pd_45b51404b5.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_8fe5bc1b5c",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "40x",
+   "source": "scc_pd_40x_14.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_8fe5bc1b5c.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_33bebf6f54",
+   "swap_image": "images/aca_bd_33bebf6f54.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_92a4fb0129",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "20x",
+   "source": "scc_pd_20x_12.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_92a4fb0129.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_d5ac926610",
+   "swap_image": "images/scc_bd_d5ac926610.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_9945a79ee9",
+   "cls": "scc_pd",
+   "slide": "P34",
+   "patient": "34",
+   "magnification": "40x",
+   "source": "scc_pd_40x_41.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_9945a79ee9.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_6aa0a7ffda",
+   "swap_image": "images/aca_bd_6aa0a7ffda.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_99611fe536",
+   "cls": "scc_pd",
+   "slide": "P31",
+   "patient": "31",
+   "magnification": "40x",
+   "source": "scc_pd_40x_21.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_99611fe536.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_628663835b",
+   "swap_image": "images/aca_pd_628663835b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_a027ac2367",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "40x",
+   "source": "scc_pd_40x_303.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_a027ac2367.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_cb04cbb525",
+   "swap_image": "images/aca_pd_cb04cbb525.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_b32091d687",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "20x",
+   "source": "scc_pd_20x_302.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_b32091d687.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_9c294a523e",
+   "swap_image": "images/aca_bd_9c294a523e.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_ba33aa22ac",
+   "cls": "scc_pd",
+   "slide": "P31",
+   "patient": "31",
+   "magnification": "40x",
+   "source": "scc_pd_40x_25.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_ba33aa22ac.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_282234add9",
+   "swap_image": "images/aca_bd_282234add9.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_bcac56af82",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_pd_20x_52.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_bcac56af82.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_1d167e0f0b",
+   "swap_image": "images/scc_bd_1d167e0f0b.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_df7b0ad867",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "20x",
+   "source": "scc_pd_20x_1.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_df7b0ad867.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_204f820c61",
+   "swap_image": "images/aca_bd_204f820c61.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_e18c48be76",
+   "cls": "scc_pd",
+   "slide": "P29",
+   "patient": "29",
+   "magnification": "20x",
+   "source": "scc_pd_20x_405.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_e18c48be76.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_c740868fe3",
+   "swap_image": "images/scc_bd_c740868fe3.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_e983516b0c",
+   "cls": "scc_pd",
+   "slide": "P34",
+   "patient": "34",
+   "magnification": "40x",
+   "source": "scc_pd_40x_37.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_e983516b0c.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_c740868fe3",
+   "swap_image": "images/scc_bd_c740868fe3.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_f3ff13e91f",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "20x",
+   "source": "scc_pd_20x_6.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_f3ff13e91f.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_1fb3a026af",
+   "swap_image": "images/scc_bd_1fb3a026af.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_f6f81c966c",
+   "cls": "scc_pd",
+   "slide": "P34",
+   "patient": "34",
+   "magnification": "40x",
+   "source": "scc_pd_40x_42.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_f6f81c966c.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_554ec9d271",
+   "swap_image": "images/aca_bd_554ec9d271.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_f7f7dd1dea",
+   "cls": "scc_pd",
+   "slide": "P38",
+   "patient": "38",
+   "magnification": "20x",
+   "source": "scc_pd_20x_2.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_f7f7dd1dea.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_86dfc2b6fb",
+   "swap_image": "images/aca_bd_86dfc2b6fb.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_f81e876e3f",
+   "cls": "scc_pd",
+   "slide": "P34",
+   "patient": "34",
+   "magnification": "40x",
+   "source": "scc_pd_40x_33.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_f81e876e3f.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_b8cf26df78",
+   "swap_image": "images/aca_pd_b8cf26df78.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_f8b560b0ca",
+   "cls": "scc_pd",
+   "slide": "P39",
+   "patient": "39",
+   "magnification": "20x",
+   "source": "scc_pd_20x_33.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_f8b560b0ca.png",
+   "removed_pair": [
+    "aca_pd",
+    "scc_bd"
+   ],
+   "swap_class": "scc_bd",
+   "swap_id": "scc_bd_c481e4f28d",
+   "swap_image": "images/scc_bd_c481e4f28d.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_fb92d3a68d",
+   "cls": "scc_pd",
+   "slide": "P40",
+   "patient": "40",
+   "magnification": "20x",
+   "source": "scc_pd_20x_301.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_fb92d3a68d.png",
+   "removed_pair": [
+    "aca_bd",
+    "aca_pd"
+   ],
+   "swap_class": "aca_bd",
+   "swap_id": "aca_bd_0b8f4c1afc",
+   "swap_image": "images/aca_bd_0b8f4c1afc.png",
+   "subset_72b": false
+  },
+  {
+   "id": "scc_pd_fe8b80edf8",
+   "cls": "scc_pd",
+   "slide": "P30",
+   "patient": "30",
+   "magnification": "20x",
+   "source": "scc_pd_20x_200.jpg",
+   "size_orig": [
+    1600,
+    1200
+   ],
+   "image": "images/scc_pd_fe8b80edf8.png",
+   "removed_pair": [
+    "aca_bd",
+    "scc_bd"
+   ],
+   "swap_class": "aca_pd",
+   "swap_id": "aca_pd_d23145f1f5",
+   "swap_image": "images/aca_pd_d23145f1f5.png",
+   "subset_72b": false
+  }
+ ]
+}

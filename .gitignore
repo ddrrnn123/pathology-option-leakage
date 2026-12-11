@@ -1,0 +1,17 @@
+# per-image outputs (downloaded by scripts/download_outputs.py)
+outputs/runs/
+outputs/calibration_robustness/run_*/
+outputs/calibration_robustness/probes/
+outputs/evaluator_robustness/prompt_probs_*.jsonl
+outputs/evaluator_robustness/q_scores_*.csv
+outputs/evaluator_robustness/pull_per_image_*.csv
+# generated
+outputs/se_pvalues/raw/
+outputs/calibration_robustness/numeric_check.json
+outputs/evaluator_robustness/input_check.json
+outputs/evaluator_robustness/step2_failed.json
+tables/
+data/splits/**/images/
+data/raw/
+__pycache__/
+runs/

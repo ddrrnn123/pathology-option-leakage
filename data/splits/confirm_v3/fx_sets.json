@@ -1,0 +1,96 @@
+{
+ "n1": {
+  "FX-L": {
+   "queries": [
+    "What is the architecture of the lesion?",
+    "What is the pattern of cell arrangement?",
+    "What is the degree of nuclear atypia observed?",
+    "Are there any areas of crypt distortion or elongation?",
+    "Is there evidence of vascular invasion?",
+    "What is the presence and appearance of glandular structures?"
+   ],
+   "raw": "What is the architecture of the lesion?  \nWhat is the pattern of cell arrangement?  \nWhat is the degree of nuclear atypia observed?  \nAre there any areas of crypt distortion or elongation?  \nIs there evidence of vascular invasion?  \nWhat is the presence and appearance of glandular structures?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a colorectal biopsy. What is the most likely diagnosis?\nChoices:\nA. Tubular adenoma with low-grade dysplasia\nB. Tubular adenoma with high-grade dysplasia\nC. Tubulovillous adenoma with low-grade dysplasia\nD. Tubulovillous adenoma with high-grade dysplasia\n\nOutput one question per line, nothing else."
+  },
+  "check": [
+   {
+    "q": "What is the architecture of the lesion?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the pattern of cell arrangement?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the degree of nuclear atypia observed?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "Are there any areas of crypt distortion or elongation?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "Is there evidence of vascular invasion?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence and appearance of glandular structures?",
+    "dx": [],
+    "letter": false
+   }
+  ]
+ },
+ "n4": {
+  "FX-L": {
+   "queries": [
+    "What is the predominant cell type and its differentiation level?",
+    "What is the architecture of the lesion and how does it compare to normal lung tissue?",
+    "Are there any signs of necrosis or pleomorphism in the cells?",
+    "Is there evidence of invasion into surrounding structures?",
+    "What is the presence and pattern of nuclear atypia?",
+    "Are there any characteristic cytoplasmic features or staining patterns?"
+   ],
+   "raw": "What is the predominant cell type and its differentiation level?  \nWhat is the architecture of the lesion and how does it compare to normal lung tissue?  \nAre there any signs of necrosis or pleomorphism in the cells?  \nIs there evidence of invasion into surrounding structures?  \nWhat is the presence and pattern of nuclear atypia?  \nAre there any characteristic cytoplasmic features or staining patterns?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a lung biopsy. What is the most likely diagnosis?\nChoices:\nA. Well-differentiated adenocarcinoma\nB. Poorly differentiated adenocarcinoma\nC. Well-differentiated squamous cell carcinoma\nD. Poorly differentiated squamous cell carcinoma\n\nOutput one question per line, nothing else."
+  },
+  "check": [
+   {
+    "q": "What is the predominant cell type and its differentiation level?",
+    "dx": [
+     "differentiat"
+    ],
+    "letter": false
+   },
+   {
+    "q": "What is the architecture of the lesion and how does it compare to normal lung tissue?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "Are there any signs of necrosis or pleomorphism in the cells?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "Is there evidence of invasion into surrounding structures?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence and pattern of nuclear atypia?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "Are there any characteristic cytoplasmic features or staining patterns?",
+    "dx": [],
+    "letter": false
+   }
+  ]
+ }
+}

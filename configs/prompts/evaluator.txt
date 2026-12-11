@@ -1,0 +1,9 @@
+Below is a description of an H&E-stained image of a {organ} biopsy, written by an image analyst. Which of the following does the description fit best?
+
+Description:
+{e}
+
+Options:
+{opts}
+
+Answer with the letter only.

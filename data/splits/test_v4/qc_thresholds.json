@@ -1,0 +1,42 @@
+{
+ "min_tissue": 0.5,
+ "sat": 0.08,
+ "min_sharpness": 143.63,
+ "dev_summary": {
+  "d1": {
+   "n": 112,
+   "tissue_min": 0.2253,
+   "tissue_lt_05": 11,
+   "sharp_min": 641.41,
+   "sharp_median": 2706.665
+  },
+  "d2": {
+   "n": 112,
+   "tissue_min": 0.5339,
+   "tissue_lt_05": 0,
+   "sharp_min": 348.7,
+   "sharp_median": 1010.68
+  },
+  "d3": {
+   "n": 112,
+   "tissue_min": 0.5261,
+   "tissue_lt_05": 0,
+   "sharp_min": 187.59,
+   "sharp_median": 917.88
+  },
+  "n1": {
+   "n": 160,
+   "tissue_min": 0.4865,
+   "tissue_lt_05": 2,
+   "sharp_min": 271.78,
+   "sharp_median": 3151.2799999999997
+  },
+  "n4": {
+   "n": 160,
+   "tissue_min": 0.5257,
+   "tissue_lt_05": 0,
+   "sharp_min": 143.63,
+   "sharp_median": 978.355
+  }
+ }
+}

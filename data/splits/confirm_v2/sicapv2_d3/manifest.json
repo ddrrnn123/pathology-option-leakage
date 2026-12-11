@@ -1,0 +1,2260 @@
+{
+ "dataset": "sicapv2",
+ "organ": "prostate",
+ "classes": [
+  "NC",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "names": {
+  "NC": "Benign prostatic tissue",
+  "G3": "Prostatic adenocarcinoma, Gleason pattern 3",
+  "G4": "Prostatic adenocarcinoma, Gleason pattern 4",
+  "G5": "Prostatic adenocarcinoma, Gleason pattern 5"
+ },
+ "seed": 20261027,
+ "source_partition": "$DATA_ROOT/SICAPv2/partition/Test/Train.xlsx",
+ "items": [
+  {
+   "id": "G3_01c4f8dd9e",
+   "cls": "G3",
+   "slide": "16B0028914",
+   "source": "16B0028914_Block_Region_1_9_11_xini_36215_yini_104453.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.58,
+   "image": "images/G3_01c4f8dd9e.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_81c2b93491",
+   "swap_image": "images/G5_81c2b93491.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_01d1281e47",
+   "cls": "G3",
+   "slide": "18B0001510G",
+   "source": "18B0001510G_Block_Region_4_24_29_xini_34891_yini_78175.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.546,
+   "image": "images/G3_01d1281e47.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_529c546786",
+   "swap_image": "images/G4_529c546786.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_35ff458203",
+   "cls": "G3",
+   "slide": "17B0031124",
+   "source": "17B0031124_Block_Region_7_11_6_xini_11830_yini_14814.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.637,
+   "image": "images/G3_35ff458203.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_2ddd930cff",
+   "swap_image": "images/NC_2ddd930cff.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_39f9b4d6ef",
+   "cls": "G3",
+   "slide": "18B0002933H",
+   "source": "18B0002933H_Block_Region_8_9_17_xini_23405_yini_64995.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.615,
+   "image": "images/G3_39f9b4d6ef.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_87838c7882",
+   "swap_image": "images/G5_87838c7882.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_3ad6eb3ddd",
+   "cls": "G3",
+   "slide": "18B0002933I",
+   "source": "18B0002933I_Block_Region_3_4_37_xini_43245_yini_60666.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.649,
+   "image": "images/G3_3ad6eb3ddd.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_d618a7b7eb",
+   "swap_image": "images/G4_d618a7b7eb.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_4ad2ea258a",
+   "cls": "G3",
+   "slide": "17B0034179",
+   "source": "17B0034179_Block_Region_3_21_2_xini_7811_yini_53020.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.605,
+   "image": "images/G3_4ad2ea258a.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_63823b098d",
+   "swap_image": "images/NC_63823b098d.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_4e1a891c50",
+   "cls": "G3",
+   "slide": "16B0022612",
+   "source": "16B0022612_Block_Region_1_41_16_xini_19763_yini_113932.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.784,
+   "image": "images/G3_4e1a891c50.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_aa58249a06",
+   "swap_image": "images/G5_aa58249a06.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_52260898f6",
+   "cls": "G3",
+   "slide": "17B0027646",
+   "source": "17B0027646_Block_Region_6_10_8_xini_14274_yini_64388.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.529,
+   "image": "images/G3_52260898f6.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_e4da59e0c5",
+   "swap_image": "images/NC_e4da59e0c5.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_55c4bc15fe",
+   "cls": "G3",
+   "slide": "18B0005125B",
+   "source": "18B0005125B_Block_Region_1_3_43_xini_52021_yini_62791.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.719,
+   "image": "images/G3_55c4bc15fe.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_67c3c71d2b",
+   "swap_image": "images/NC_67c3c71d2b.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_56bc2b5dfa",
+   "cls": "G3",
+   "slide": "16B0003394",
+   "source": "16B0003394_Block_Region_3_3_8_xini_15167_yini_48003.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.587,
+   "image": "images/G3_56bc2b5dfa.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_aedd4ca4d1",
+   "swap_image": "images/G5_aedd4ca4d1.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_5f2f5b1520",
+   "cls": "G3",
+   "slide": "16B0022615",
+   "source": "16B0022615_Block_Region_4_13_23_xini_26536_yini_16776.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.505,
+   "image": "images/G3_5f2f5b1520.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_ded7a0f666",
+   "swap_image": "images/G4_ded7a0f666.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_7ff1663a1e",
+   "cls": "G3",
+   "slide": "18B001071J",
+   "source": "18B001071J_Block_Region_2_3_9_xini_24585_yini_74473.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.563,
+   "image": "images/G3_7ff1663a1e.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_1fdf3b15bf",
+   "swap_image": "images/G4_1fdf3b15bf.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_826d966201",
+   "cls": "G3",
+   "slide": "18B0006179I",
+   "source": "18B0006179I_Block_Region_1_2_4_xini_15824_yini_73505.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.867,
+   "image": "images/G3_826d966201.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_dc403d5b95",
+   "swap_image": "images/G5_dc403d5b95.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_8f60935777",
+   "cls": "G3",
+   "slide": "16B0022610",
+   "source": "16B0022610_Block_Region_9_1_18_xini_29750_yini_6982.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.679,
+   "image": "images/G3_8f60935777.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_46af69328f",
+   "swap_image": "images/NC_46af69328f.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_a6c0a26d3a",
+   "cls": "G3",
+   "slide": "17B0031053",
+   "source": "17B0031053_Block_Region_11_10_4_xini_26435_yini_18481.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.516,
+   "image": "images/G3_a6c0a26d3a.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_aedd4ca4d1",
+   "swap_image": "images/G5_aedd4ca4d1.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_b90a59cec4",
+   "cls": "G3",
+   "slide": "18B0002975B",
+   "source": "18B0002975B_Block_Region_2_5_8_xini_14475_yini_7634.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.68,
+   "image": "images/G3_b90a59cec4.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_cf6c8aff4a",
+   "swap_image": "images/G4_cf6c8aff4a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_b91be211f9",
+   "cls": "G3",
+   "slide": "18B0003032A",
+   "source": "18B0003032A_Block_Region_2_5_18_xini_24571_yini_6504.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.655,
+   "image": "images/G3_b91be211f9.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_8a6980ee52",
+   "swap_image": "images/NC_8a6980ee52.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_bb8da426e4",
+   "cls": "G3",
+   "slide": "18B000646H",
+   "source": "18B000646H_Block_Region_20_2_2_xini_50979_yini_54166.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.748,
+   "image": "images/G3_bb8da426e4.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_fdf6cefb81",
+   "swap_image": "images/NC_fdf6cefb81.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_bd73b9edb7",
+   "cls": "G3",
+   "slide": "16B0022608",
+   "source": "16B0022608_Block_Region_0_4_8_xini_14263_yini_115918.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.745,
+   "image": "images/G3_bd73b9edb7.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_ed3dea9c18",
+   "swap_image": "images/NC_ed3dea9c18.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_ca2814cbb7",
+   "cls": "G3",
+   "slide": "18B0005477G",
+   "source": "18B0005477G_Block_Region_8_11_20_xini_32795_yini_17964.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.61,
+   "image": "images/G3_ca2814cbb7.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_99d93be04e",
+   "swap_image": "images/G5_99d93be04e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_cb597c3712",
+   "cls": "G3",
+   "slide": "17B0017506",
+   "source": "17B0017506_Block_Region_1_8_6_xini_11799_yini_124528.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.514,
+   "image": "images/G3_cb597c3712.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_d43fe31d50",
+   "swap_image": "images/NC_d43fe31d50.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_e0f50c0b2a",
+   "cls": "G3",
+   "slide": "16B0022786",
+   "source": "16B0022786_Block_Region_0_6_1_xini_14337_yini_103344.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.613,
+   "image": "images/G3_e0f50c0b2a.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_3bc703b71a",
+   "swap_image": "images/G5_3bc703b71a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_e1da2a4e6f",
+   "cls": "G3",
+   "slide": "18B0004349A",
+   "source": "18B0004349A_Block_Region_7_0_29_xini_39899_yini_40720.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.508,
+   "image": "images/G3_e1da2a4e6f.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_1653f78a3c",
+   "swap_image": "images/G4_1653f78a3c.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_e6e6082298",
+   "cls": "G3",
+   "slide": "17B0015554",
+   "source": "17B0015554_Block_Region_4_4_3_xini_51912_yini_96053.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.509,
+   "image": "images/G3_e6e6082298.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_ded7a0f666",
+   "swap_image": "images/G4_ded7a0f666.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_e8bdc4139f",
+   "cls": "G3",
+   "slide": "16B0008045",
+   "source": "16B0008045_Block_Region_0_1_2_xini_8017_yini_1563.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.601,
+   "image": "images/G3_e8bdc4139f.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_63823b098d",
+   "swap_image": "images/NC_63823b098d.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_f7f9c6f5ff",
+   "cls": "G3",
+   "slide": "18B0003894H",
+   "source": "18B0003894H_Block_Region_8_11_20_xini_26526_yini_59590.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.531,
+   "image": "images/G3_f7f9c6f5ff.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_3bc703b71a",
+   "swap_image": "images/G5_3bc703b71a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_fbccdd4df6",
+   "cls": "G3",
+   "slide": "18B0006622E",
+   "source": "18B0006622E_Block_Region_0_3_19_xini_33232_yini_148209.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.735,
+   "image": "images/G3_fbccdd4df6.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_529c546786",
+   "swap_image": "images/G4_529c546786.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G3_fc741630d4",
+   "cls": "G3",
+   "slide": "18B0003808K",
+   "source": "18B0003808K_Block_Region_7_27_4_xini_15996_yini_45007.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.693,
+   "image": "images/G3_fc741630d4.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_3ce5f8f9a8",
+   "swap_image": "images/G4_3ce5f8f9a8.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_0181078919",
+   "cls": "G4",
+   "slide": "17B0016583",
+   "source": "17B0016583_Block_Region_3_14_15_xini_43506_yini_98253.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.54,
+   "image": "images/G4_0181078919.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_cb597c3712",
+   "swap_image": "images/G3_cb597c3712.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_072b54b093",
+   "cls": "G4",
+   "slide": "17B0015969",
+   "source": "17B0015969_Block_Region_1_21_11_xini_16974_yini_72012.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.731,
+   "image": "images/G4_072b54b093.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_5213e8e507",
+   "swap_image": "images/NC_5213e8e507.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_077930d33b",
+   "cls": "G4",
+   "slide": "17B0034674",
+   "source": "17B0034674_Block_Region_2_26_17_xini_22726_yini_134081.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.589,
+   "image": "images/G4_077930d33b.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_a1f308a73c",
+   "swap_image": "images/G5_a1f308a73c.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_1653f78a3c",
+   "cls": "G4",
+   "slide": "17B0031879",
+   "source": "17B0031879_Block_Region_0_9_5_xini_15683_yini_129010.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.854,
+   "image": "images/G4_1653f78a3c.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_3ad6eb3ddd",
+   "swap_image": "images/G3_3ad6eb3ddd.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_1fdf3b15bf",
+   "cls": "G4",
+   "slide": "16B0023613",
+   "source": "16B0023613_Block_Region_3_23_32_xini_43671_yini_106946.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.652,
+   "image": "images/G4_1fdf3b15bf.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_02db030fc6",
+   "swap_image": "images/NC_02db030fc6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_3ce5f8f9a8",
+   "cls": "G4",
+   "slide": "18B0006179I",
+   "source": "18B0006179I_Block_Region_1_0_17_xini_29136_yini_71457.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.582,
+   "image": "images/G4_3ce5f8f9a8.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_d716e0c9a0",
+   "swap_image": "images/G5_d716e0c9a0.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_4178143dc4",
+   "cls": "G4",
+   "slide": "18B0006621D",
+   "source": "18B0006621D_Block_Region_2_1_25_xini_33870_yini_66086.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.778,
+   "image": "images/G4_4178143dc4.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_3b074d8f84",
+   "swap_image": "images/NC_3b074d8f84.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_4c8638c929",
+   "cls": "G4",
+   "slide": "18B0006177A",
+   "source": "18B0006177A_Block_Region_2_2_3_xini_35309_yini_143395.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.813,
+   "image": "images/G4_4c8638c929.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_01fc6945e6",
+   "swap_image": "images/G5_01fc6945e6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_529c546786",
+   "cls": "G4",
+   "slide": "16B0022608",
+   "source": "16B0022608_Block_Region_0_2_5_xini_11191_yini_113870.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.686,
+   "image": "images/G4_529c546786.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_a19ff454a9",
+   "swap_image": "images/NC_a19ff454a9.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_556d86b230",
+   "cls": "G4",
+   "slide": "18B0001506G",
+   "source": "18B0001506G_Block_Region_4_4_24_xini_30139_yini_78786.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.548,
+   "image": "images/G4_556d86b230.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_9e0ad071bd",
+   "swap_image": "images/NC_9e0ad071bd.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_66b0c31124",
+   "cls": "G4",
+   "slide": "16B0001851",
+   "source": "16B0001851_Block_Region_1_8_10_xini_17043_yini_67978.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.568,
+   "image": "images/G4_66b0c31124.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_cb597c3712",
+   "swap_image": "images/G3_cb597c3712.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_72b1d02b3c",
+   "cls": "G4",
+   "slide": "18B0005125B",
+   "source": "18B0005125B_Block_Region_1_4_22_xini_30517_yini_63815.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.575,
+   "image": "images/G4_72b1d02b3c.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_02db030fc6",
+   "swap_image": "images/NC_02db030fc6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_82805797cd",
+   "cls": "G4",
+   "slide": "17B0027646",
+   "source": "17B0027646_Block_Region_6_26_32_xini_38850_yini_80772.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.615,
+   "image": "images/G4_82805797cd.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_e58582d94e",
+   "swap_image": "images/G5_e58582d94e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_84986dd725",
+   "cls": "G4",
+   "slide": "18B0005124A",
+   "source": "18B0005124A_Block_Region_6_2_7_xini_32949_yini_96070.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.835,
+   "image": "images/G4_84986dd725.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_bb8da426e4",
+   "swap_image": "images/G3_bb8da426e4.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_9857f90225",
+   "cls": "G4",
+   "slide": "16B0022786",
+   "source": "16B0022786_Block_Region_1_18_20_xini_27507_yini_63882.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.635,
+   "image": "images/G4_9857f90225.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_1d303b286f",
+   "swap_image": "images/NC_1d303b286f.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_b0b135dc7e",
+   "cls": "G4",
+   "slide": "18B0005718B",
+   "source": "18B0005718B_Block_Region_8_5_6_xini_28441_yini_15722.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.671,
+   "image": "images/G4_b0b135dc7e.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_1de3ed0d57",
+   "swap_image": "images/G5_1de3ed0d57.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_bf2dce7870",
+   "cls": "G4",
+   "slide": "17B00208864",
+   "source": "17B00208864_Block_Region_0_18_10_xini_15886_yini_158443.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.7,
+   "image": "images/G4_bf2dce7870.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_d872fc410d",
+   "swap_image": "images/G5_d872fc410d.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_c220da8674",
+   "cls": "G4",
+   "slide": "18B0005773",
+   "source": "18B0005773_Block_Region_3_0_11_xini_24382_yini_52393.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.58,
+   "image": "images/G4_c220da8674.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_68c6b58156",
+   "swap_image": "images/NC_68c6b58156.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_c6f68404e5",
+   "cls": "G4",
+   "slide": "17B0034179",
+   "source": "17B0034179_Block_Region_3_13_4_xini_9859_yini_44828.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.749,
+   "image": "images/G4_c6f68404e5.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_e6e6082298",
+   "swap_image": "images/G3_e6e6082298.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_cf6c8aff4a",
+   "cls": "G4",
+   "slide": "16B0023614",
+   "source": "16B0023614_Block_Region_2_21_8_xini_16686_yini_72677.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.776,
+   "image": "images/G4_cf6c8aff4a.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_e6e6082298",
+   "swap_image": "images/G3_e6e6082298.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_d163f5898c",
+   "cls": "G4",
+   "slide": "18B0003808K",
+   "source": "18B0003808K_Block_Region_7_37_0_xini_11900_yini_55247.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.657,
+   "image": "images/G4_d163f5898c.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_1d303b286f",
+   "swap_image": "images/NC_1d303b286f.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_d618a7b7eb",
+   "cls": "G4",
+   "slide": "17B0016579",
+   "source": "17B0016579_Block_Region_6_5_41_xini_52891_yini_7023.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.777,
+   "image": "images/G4_d618a7b7eb.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_5f2f5b1520",
+   "swap_image": "images/G3_5f2f5b1520.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_d8ae454170",
+   "cls": "G4",
+   "slide": "18B0003901F",
+   "source": "18B0003901F_Block_Region_5_6_15_xini_25490_yini_56229.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.922,
+   "image": "images/G4_d8ae454170.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_3bc703b71a",
+   "swap_image": "images/G5_3bc703b71a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_ded7a0f666",
+   "cls": "G4",
+   "slide": "18B0001510J",
+   "source": "18B0001510J_Block_Region_2_7_34_xini_40351_yini_69186.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.532,
+   "image": "images/G4_ded7a0f666.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_87838c7882",
+   "swap_image": "images/G5_87838c7882.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_dfecd202cd",
+   "cls": "G4",
+   "slide": "17B0011996",
+   "source": "17B0011996_Block_Region_5_11_9_xini_15839_yini_64911.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.546,
+   "image": "images/G4_dfecd202cd.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_826d966201",
+   "swap_image": "images/G3_826d966201.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_ed491669d1",
+   "cls": "G4",
+   "slide": "18B0002930B",
+   "source": "18B0002930B_Block_Region_4_5_22_xini_28697_yini_8774.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.682,
+   "image": "images/G4_ed491669d1.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_01fc6945e6",
+   "swap_image": "images/G5_01fc6945e6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_f493053700",
+   "cls": "G4",
+   "slide": "18B0002975B",
+   "source": "18B0002975B_Block_Region_2_3_18_xini_24715_yini_5586.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.819,
+   "image": "images/G4_f493053700.png",
+   "removed_pair": [
+    "NC",
+    "G5"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_56bc2b5dfa",
+   "swap_image": "images/G3_56bc2b5dfa.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G4_f97c3bdedf",
+   "cls": "G4",
+   "slide": "18B0001510G",
+   "source": "18B0001510G_Block_Region_4_15_14_xini_19531_yini_68959.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.731,
+   "image": "images/G4_f97c3bdedf.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_02db030fc6",
+   "swap_image": "images/NC_02db030fc6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_01c552fdca",
+   "cls": "G5",
+   "slide": "18B0006179I",
+   "source": "18B0006179I_Block_Region_1_1_41_xini_53712_yini_72481.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.524,
+   "image": "images/G5_01c552fdca.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_9b2d1b1c09",
+   "swap_image": "images/NC_9b2d1b1c09.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_01fc6945e6",
+   "cls": "G5",
+   "slide": "18B0005773",
+   "source": "18B0005773_Block_Region_3_1_17_xini_30526_yini_53417.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.655,
+   "image": "images/G5_01fc6945e6.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_68c6b58156",
+   "swap_image": "images/NC_68c6b58156.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_06089e034c",
+   "cls": "G5",
+   "slide": "18B0005773",
+   "source": "18B0005773_Block_Region_3_3_29_xini_42814_yini_55465.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.775,
+   "image": "images/G5_06089e034c.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_68c6b58156",
+   "swap_image": "images/NC_68c6b58156.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_1222d68ec3",
+   "cls": "G5",
+   "slide": "18B0001159D",
+   "source": "18B0001159D_Block_Region_3_1_2_xini_10896_yini_3955.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.549,
+   "image": "images/G5_1222d68ec3.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_ed491669d1",
+   "swap_image": "images/G4_ed491669d1.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_1de3ed0d57",
+   "cls": "G5",
+   "slide": "16B0006668",
+   "source": "16B0006668_Block_Region_3_19_10_xini_64718_yini_87100.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.754,
+   "image": "images/G5_1de3ed0d57.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_9e0ad071bd",
+   "swap_image": "images/NC_9e0ad071bd.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_20fa9b1891",
+   "cls": "G5",
+   "slide": "17B0035225",
+   "source": "17B0035225_Block_Region_12_25_1_xini_15765_yini_25498.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.569,
+   "image": "images/G5_20fa9b1891.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_cb597c3712",
+   "swap_image": "images/G3_cb597c3712.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_3bc703b71a",
+   "cls": "G5",
+   "slide": "16B0006669",
+   "source": "16B0006669_Block_Region_15_0_6_xini_13702_yini_35857.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.645,
+   "image": "images/G5_3bc703b71a.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_d21047316a",
+   "swap_image": "images/NC_d21047316a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_4d8ebe8a8f",
+   "cls": "G5",
+   "slide": "16B0001851",
+   "source": "16B0001851_Block_Region_1_1_2_xini_8851_yini_60810.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.655,
+   "image": "images/G5_4d8ebe8a8f.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_0181078919",
+   "swap_image": "images/G4_0181078919.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_5a67bd7c4a",
+   "cls": "G5",
+   "slide": "17B0024162",
+   "source": "17B0024162_Block_Region_4_10_5_xini_21057_yini_46682.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.554,
+   "image": "images/G5_5a67bd7c4a.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_63823b098d",
+   "swap_image": "images/NC_63823b098d.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_7ee03b974e",
+   "cls": "G5",
+   "slide": "18B0006177A",
+   "source": "18B0006177A_Block_Region_2_6_17_xini_49645_yini_147491.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.572,
+   "image": "images/G5_7ee03b974e.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_66b0c31124",
+   "swap_image": "images/G4_66b0c31124.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_81c2b93491",
+   "cls": "G5",
+   "slide": "16B0006695",
+   "source": "16B0006695_Block_Region_3_6_10_xini_16211_yini_112898.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.686,
+   "image": "images/G5_81c2b93491.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_b90a59cec4",
+   "swap_image": "images/G3_b90a59cec4.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_82c544c675",
+   "cls": "G5",
+   "slide": "16B0006668",
+   "source": "16B0006668_Block_Region_3_27_1_xini_55502_yini_95292.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.563,
+   "image": "images/G5_82c544c675.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_78854fcd2f",
+   "swap_image": "images/NC_78854fcd2f.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_87838c7882",
+   "cls": "G5",
+   "slide": "18B0003896D",
+   "source": "18B0003896D_Block_Region_11_1_15_xini_21248_yini_39658.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.585,
+   "image": "images/G5_87838c7882.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_82805797cd",
+   "swap_image": "images/G4_82805797cd.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_99d93be04e",
+   "cls": "G5",
+   "slide": "17B0034675",
+   "source": "17B0034675_Block_Region_4_2_3_xini_8728_yini_3323.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.633,
+   "image": "images/G5_99d93be04e.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_bb8da426e4",
+   "swap_image": "images/G3_bb8da426e4.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_a0ae93732c",
+   "cls": "G5",
+   "slide": "17B0024162",
+   "source": "17B0024162_Block_Region_4_8_3_xini_19009_yini_44634.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.548,
+   "image": "images/G5_a0ae93732c.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_4c8638c929",
+   "swap_image": "images/G4_4c8638c929.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_a1f308a73c",
+   "cls": "G5",
+   "slide": "17B0034675",
+   "source": "17B0034675_Block_Region_4_8_10_xini_15896_yini_9467.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.7,
+   "image": "images/G5_a1f308a73c.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_8a6980ee52",
+   "swap_image": "images/NC_8a6980ee52.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_a26ea77566",
+   "cls": "G5",
+   "slide": "16B0001851",
+   "source": "16B0001851_Block_Region_3_1_1_xini_11114_yini_3469.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.71,
+   "image": "images/G5_a26ea77566.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_bf2dce7870",
+   "swap_image": "images/G4_bf2dce7870.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_aa58249a06",
+   "cls": "G5",
+   "slide": "18B0006177A",
+   "source": "18B0006177A_Block_Region_2_5_16_xini_48621_yini_146467.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.802,
+   "image": "images/G5_aa58249a06.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_0181078919",
+   "swap_image": "images/G4_0181078919.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_aedd4ca4d1",
+   "cls": "G5",
+   "slide": "18B0001159D",
+   "source": "18B0001159D_Block_Region_3_1_4_xini_12944_yini_3955.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.645,
+   "image": "images/G5_aedd4ca4d1.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_66b0c31124",
+   "swap_image": "images/G4_66b0c31124.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_b70664466b",
+   "cls": "G5",
+   "slide": "18B0003808K",
+   "source": "18B0003808K_Block_Region_7_10_4_xini_15996_yini_27599.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.61,
+   "image": "images/G5_b70664466b.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_b0b135dc7e",
+   "swap_image": "images/G4_b0b135dc7e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_b816e10ea3",
+   "cls": "G5",
+   "slide": "17B0035225",
+   "source": "17B0035225_Block_Region_12_22_5_xini_19861_yini_22426.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.61,
+   "image": "images/G5_b816e10ea3.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_55c4bc15fe",
+   "swap_image": "images/G3_55c4bc15fe.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_bd86d7b8f2",
+   "cls": "G5",
+   "slide": "18B0003808K",
+   "source": "18B0003808K_Block_Region_7_16_4_xini_15996_yini_33743.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.696,
+   "image": "images/G5_bd86d7b8f2.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_4e1a891c50",
+   "swap_image": "images/G3_4e1a891c50.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_c671cf6263",
+   "cls": "G5",
+   "slide": "18B0003896D",
+   "source": "18B0003896D_Block_Region_11_1_13_xini_19200_yini_39658.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.563,
+   "image": "images/G5_c671cf6263.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_7ff1663a1e",
+   "swap_image": "images/G3_7ff1663a1e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_d716e0c9a0",
+   "cls": "G5",
+   "slide": "16B0006669",
+   "source": "16B0006669_Block_Region_15_1_1_xini_8582_yini_36881.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.76,
+   "image": "images/G5_d716e0c9a0.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_1ecd28b90c",
+   "swap_image": "images/NC_1ecd28b90c.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_d872fc410d",
+   "cls": "G5",
+   "slide": "16B0006695",
+   "source": "16B0006695_Block_Region_3_5_9_xini_15187_yini_111874.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.557,
+   "image": "images/G5_d872fc410d.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_3ad6eb3ddd",
+   "swap_image": "images/G3_3ad6eb3ddd.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_dc403d5b95",
+   "cls": "G5",
+   "slide": "18B0006177A",
+   "source": "18B0006177A_Block_Region_1_1_0_xini_62629_yini_147142.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.513,
+   "image": "images/G5_dc403d5b95.png",
+   "removed_pair": [
+    "NC",
+    "G3"
+   ],
+   "swap_class": "NC",
+   "swap_id": "NC_2ddd930cff",
+   "swap_image": "images/NC_2ddd930cff.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_dd5a13b61c",
+   "cls": "G5",
+   "slide": "18B0006179I",
+   "source": "18B0006179I_Block_Region_1_3_43_xini_55760_yini_74529.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.631,
+   "image": "images/G5_dd5a13b61c.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_39f9b4d6ef",
+   "swap_image": "images/G3_39f9b4d6ef.png",
+   "subset_72b": true
+  },
+  {
+   "id": "G5_e58582d94e",
+   "cls": "G5",
+   "slide": "18B0003896D",
+   "source": "18B0003896D_Block_Region_11_1_14_xini_20224_yini_39658.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.735,
+   "image": "images/G5_e58582d94e.png",
+   "removed_pair": [
+    "NC",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_55c4bc15fe",
+   "swap_image": "images/G3_55c4bc15fe.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_02db030fc6",
+   "cls": "NC",
+   "slide": "18B0006623D",
+   "source": "18B0006623D_Block_Region_5_1_25_xini_39894_yini_85494.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.678,
+   "image": "images/NC_02db030fc6.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_7ff1663a1e",
+   "swap_image": "images/G3_7ff1663a1e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_1d303b286f",
+   "cls": "NC",
+   "slide": "18B0006623B",
+   "source": "18B0006623B_Block_Region_0_2_6_xini_28392_yini_131679.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.719,
+   "image": "images/NC_1d303b286f.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_fbccdd4df6",
+   "swap_image": "images/G3_fbccdd4df6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_1ecd28b90c",
+   "cls": "NC",
+   "slide": "18B0006623G",
+   "source": "18B0006623G_Block_Region_2_1_9_xini_24573_yini_152132.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.683,
+   "image": "images/NC_1ecd28b90c.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_b0b135dc7e",
+   "swap_image": "images/G4_b0b135dc7e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_2ddd930cff",
+   "cls": "NC",
+   "slide": "18B0006623A",
+   "source": "18B0006623A_Block_Region_14_1_28_xini_55540_yini_40983.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.727,
+   "image": "images/NC_2ddd930cff.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_b816e10ea3",
+   "swap_image": "images/G5_b816e10ea3.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_3b074d8f84",
+   "cls": "NC",
+   "slide": "18B0005478C",
+   "source": "18B0005478C_Block_Region_5_25_9_xini_27954_yini_97262.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.657,
+   "image": "images/NC_3b074d8f84.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_3bc703b71a",
+   "swap_image": "images/G5_3bc703b71a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_41134f6ce3",
+   "cls": "NC",
+   "slide": "18B0006623C",
+   "source": "18B0006623C_Block_Region_3_3_10_xini_34169_yini_144040.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.663,
+   "image": "images/NC_41134f6ce3.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_7ff1663a1e",
+   "swap_image": "images/G3_7ff1663a1e.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_46af69328f",
+   "cls": "NC",
+   "slide": "16B0027039",
+   "source": "16B0027039_Block_Region_3_6_3_xini_12469_yini_129465.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.652,
+   "image": "images/NC_46af69328f.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_a26ea77566",
+   "swap_image": "images/G5_a26ea77566.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_51077054b6",
+   "cls": "NC",
+   "slide": "18B0005478I",
+   "source": "18B0005478I_Block_Region_2_5_1_xini_8780_yini_139950.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.685,
+   "image": "images/NC_51077054b6.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_d8ae454170",
+   "swap_image": "images/G4_d8ae454170.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_5213e8e507",
+   "cls": "NC",
+   "slide": "18B0006623I",
+   "source": "18B0006623I_Block_Region_2_6_10_xini_16315_yini_150404.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.652,
+   "image": "images/NC_5213e8e507.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_d163f5898c",
+   "swap_image": "images/G4_d163f5898c.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_5c4fa1020a",
+   "cls": "NC",
+   "slide": "18B0005478H",
+   "source": "18B0005478H_Block_Region_8_9_2_xini_25002_yini_11634.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.504,
+   "image": "images/NC_5c4fa1020a.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_fc741630d4",
+   "swap_image": "images/G3_fc741630d4.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_63823b098d",
+   "cls": "NC",
+   "slide": "16B0028814",
+   "source": "16B0028814_Block_Region_2_4_12_xini_21865_yini_118089.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.693,
+   "image": "images/NC_63823b098d.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_1de3ed0d57",
+   "swap_image": "images/G5_1de3ed0d57.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_67c3c71d2b",
+   "cls": "NC",
+   "slide": "18B0006623F",
+   "source": "18B0006623F_Block_Region_9_9_1_xini_14403_yini_105203.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.607,
+   "image": "images/NC_67c3c71d2b.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_077930d33b",
+   "swap_image": "images/G4_077930d33b.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_68c6b58156",
+   "cls": "NC",
+   "slide": "16B0028815",
+   "source": "16B0028815_Block_Region_3_4_24_xini_32121_yini_13113.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.521,
+   "image": "images/NC_68c6b58156.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_d8ae454170",
+   "swap_image": "images/G4_d8ae454170.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_6d354bc2ea",
+   "cls": "NC",
+   "slide": "16B0028817",
+   "source": "16B0028817_Block_Region_17_8_16_xini_35824_yini_10251.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.59,
+   "image": "images/NC_6d354bc2ea.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_87838c7882",
+   "swap_image": "images/G5_87838c7882.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_78854fcd2f",
+   "cls": "NC",
+   "slide": "18B0005478F",
+   "source": "18B0005478F_Block_Region_8_1_1_xini_6791_yini_99218.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.64,
+   "image": "images/NC_78854fcd2f.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_1222d68ec3",
+   "swap_image": "images/G5_1222d68ec3.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_8a6980ee52",
+   "cls": "NC",
+   "slide": "18B0005478J",
+   "source": "18B0005478J_Block_Region_1_1_3_xini_19917_yini_162205.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.524,
+   "image": "images/NC_8a6980ee52.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_fbccdd4df6",
+   "swap_image": "images/G3_fbccdd4df6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_9b2d1b1c09",
+   "cls": "NC",
+   "slide": "16B0028816",
+   "source": "16B0028816_Block_Region_6_14_7_xini_33984_yini_115223.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.668,
+   "image": "images/NC_9b2d1b1c09.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_d872fc410d",
+   "swap_image": "images/G5_d872fc410d.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_9e0ad071bd",
+   "cls": "NC",
+   "slide": "18B0005478D",
+   "source": "18B0005478D_Block_Region_6_14_11_xini_56861_yini_134021.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.594,
+   "image": "images/NC_9e0ad071bd.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_52260898f6",
+   "swap_image": "images/G3_52260898f6.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_a19ff454a9",
+   "cls": "NC",
+   "slide": "18B0005478G",
+   "source": "18B0005478G_Block_Region_0_20_17_xini_59641_yini_136872.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.897,
+   "image": "images/NC_a19ff454a9.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_a6c0a26d3a",
+   "swap_image": "images/G3_a6c0a26d3a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_ba14dec1f8",
+   "cls": "NC",
+   "slide": "18B0005478E",
+   "source": "18B0005478E_Block_Region_4_1_20_xini_34136_yini_104562.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.67,
+   "image": "images/NC_ba14dec1f8.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_077930d33b",
+   "swap_image": "images/G4_077930d33b.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_bb71ae2876",
+   "cls": "NC",
+   "slide": "18B0006623J",
+   "source": "18B0006623J_Block_Region_1_1_0_xini_5795_yini_109609.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.535,
+   "image": "images/NC_bb71ae2876.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_84986dd725",
+   "swap_image": "images/G4_84986dd725.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_bbcee5b023",
+   "cls": "NC",
+   "slide": "16B0027040",
+   "source": "16B0027040_Block_Region_1_23_22_xini_40169_yini_131019.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.761,
+   "image": "images/NC_bbcee5b023.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_1de3ed0d57",
+   "swap_image": "images/G5_1de3ed0d57.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_ca7b474c2a",
+   "cls": "NC",
+   "slide": "18B0005478A",
+   "source": "18B0005478A_Block_Region_1_2_0_xini_22325_yini_149107.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.568,
+   "image": "images/NC_ca7b474c2a.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_d163f5898c",
+   "swap_image": "images/G4_d163f5898c.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_d21047316a",
+   "cls": "NC",
+   "slide": "16B0022616",
+   "source": "16B0022616_Block_Region_0_12_4_xini_8007_yini_153899.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.511,
+   "image": "images/NC_d21047316a.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_4e1a891c50",
+   "swap_image": "images/G3_4e1a891c50.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_d43fe31d50",
+   "cls": "NC",
+   "slide": "16B0028813",
+   "source": "16B0028813_Block_Region_5_35_22_xini_31962_yini_139195.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.599,
+   "image": "images/NC_d43fe31d50.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_a6c0a26d3a",
+   "swap_image": "images/G3_a6c0a26d3a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_e4da59e0c5",
+   "cls": "NC",
+   "slide": "18B0006623H",
+   "source": "18B0006623H_Block_Region_0_3_14_xini_30917_yini_98551.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.628,
+   "image": "images/NC_e4da59e0c5.png",
+   "removed_pair": [
+    "G3",
+    "G4"
+   ],
+   "swap_class": "G3",
+   "swap_id": "G3_ca2814cbb7",
+   "swap_image": "images/G3_ca2814cbb7.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_ed3dea9c18",
+   "cls": "NC",
+   "slide": "18B0005478B",
+   "source": "18B0005478B_Block_Region_7_1_8_xini_42660_yini_82680.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.698,
+   "image": "images/NC_ed3dea9c18.png",
+   "removed_pair": [
+    "G4",
+    "G5"
+   ],
+   "swap_class": "G5",
+   "swap_id": "G5_3bc703b71a",
+   "swap_image": "images/G5_3bc703b71a.png",
+   "subset_72b": true
+  },
+  {
+   "id": "NC_fdf6cefb81",
+   "cls": "NC",
+   "slide": "16B0028822",
+   "source": "16B0028822_Block_Region_3_4_5_xini_16561_yini_54950.jpg",
+   "size": [
+    512,
+    512
+   ],
+   "tissue_fraction": 0.758,
+   "image": "images/NC_fdf6cefb81.png",
+   "removed_pair": [
+    "G3",
+    "G5"
+   ],
+   "swap_class": "G4",
+   "swap_id": "G4_0181078919",
+   "swap_image": "images/G4_0181078919.png",
+   "subset_72b": true
+  }
+ ]
+}

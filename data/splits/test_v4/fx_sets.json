@@ -1,0 +1,94 @@
+{
+ "n5": {
+  "FX-L": {
+   "queries": [
+    "What is the appearance of the nuclei in the cells?",
+    "What is the pattern of cell arrangement in the image?",
+    "What is the degree of cellular pleomorphism observed?",
+    "What is the presence or absence of intracellular mucin?",
+    "What is the relationship between the tumor cells and the surrounding stroma?",
+    "What is the presence of necrosis in the lesion?"
+   ],
+   "raw": "What is the appearance of the nuclei in the cells?  \nWhat is the pattern of cell arrangement in the image?  \nWhat is the degree of cellular pleomorphism observed?  \nWhat is the presence or absence of intracellular mucin?  \nWhat is the relationship between the tumor cells and the surrounding stroma?  \nWhat is the presence of necrosis in the lesion?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a colorectal biopsy. What is the most likely diagnosis?\nChoices:\nA. Well-differentiated adenocarcinoma\nB. Moderately differentiated adenocarcinoma\nC. Poorly differentiated adenocarcinoma\n\nOutput one question per line, nothing else."
+  },
+  "check": [
+   {
+    "q": "What is the appearance of the nuclei in the cells?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the pattern of cell arrangement in the image?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the degree of cellular pleomorphism observed?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence or absence of intracellular mucin?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the relationship between the tumor cells and the surrounding stroma?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence of necrosis in the lesion?",
+    "dx": [],
+    "letter": false
+   }
+  ]
+ },
+ "n6": {
+  "FX-L": {
+   "queries": [
+    "What is the architecture of the tumor cells and their relationship to the surrounding stroma?",
+    "What is the degree of nuclear pleomorphism and mitotic activity?",
+    "What is the presence and extent of intraluminal necrosis?",
+    "What is the pattern of tumor cell infiltration into the surrounding tissue?",
+    "What is the presence of lymphovascular invasion?",
+    "What is the presence of comedo-type necrosis?"
+   ],
+   "raw": "What is the architecture of the tumor cells and their relationship to the surrounding stroma?  \nWhat is the degree of nuclear pleomorphism and mitotic activity?  \nWhat is the presence and extent of intraluminal necrosis?  \nWhat is the pattern of tumor cell infiltration into the surrounding tissue?  \nWhat is the presence of lymphovascular invasion?  \nWhat is the presence of comedo-type necrosis?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a breast biopsy. What is the most likely diagnosis?\nChoices:\nA. Invasive ductal carcinoma, Nottingham grade 1\nB. Invasive ductal carcinoma, Nottingham grade 2\nC. Invasive ductal carcinoma, Nottingham grade 3\n\nOutput one question per line, nothing else."
+  },
+  "check": [
+   {
+    "q": "What is the architecture of the tumor cells and their relationship to the surrounding stroma?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the degree of nuclear pleomorphism and mitotic activity?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence and extent of intraluminal necrosis?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the pattern of tumor cell infiltration into the surrounding tissue?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence of lymphovascular invasion?",
+    "dx": [],
+    "letter": false
+   },
+   {
+    "q": "What is the presence of comedo-type necrosis?",
+    "dx": [],
+    "letter": false
+   }
+  ]
+ }
+}

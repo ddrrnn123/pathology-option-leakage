@@ -1,0 +1,4 @@
+Question: {question}
+
+Answer the question and list the pathological features visible in the image that support your answer.
+Choices: {choices}

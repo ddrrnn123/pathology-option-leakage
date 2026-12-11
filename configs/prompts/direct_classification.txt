@@ -1,0 +1,5 @@
+Question: {q}
+Choices:
+{c}
+
+Answer with the letter of the correct choice only.

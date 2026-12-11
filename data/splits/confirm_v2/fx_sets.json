@@ -1,0 +1,188 @@
+{
+ "unitopatho": {
+  "FX-L": {
+   "queries": [
+    "What is the architecture of the glandular structures in the image?",
+    "What is the presence and distribution of nuclear atypia?",
+    "What is the pattern of cell proliferation and arrangement?",
+    "What is the presence of dysplastic changes or architectural distortion?",
+    "What is the composition of the lesion in terms of epithelial and stromal components?",
+    "What is the presence of vascular invasion or infiltration?"
+   ],
+   "raw": "What is the architecture of the glandular structures in the image?  \nWhat is the presence and distribution of nuclear atypia?  \nWhat is the pattern of cell proliferation and arrangement?  \nWhat is the presence of dysplastic changes or architectural distortion?  \nWhat is the composition of the lesion in terms of epithelial and stromal components?  \nWhat is the presence of vascular invasion or infiltration?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a colorectal biopsy. What is the most likely diagnosis?\nChoices:\nA. Normal colonic mucosa\nB. Hyperplastic polyp\nC. Tubular adenoma\nD. Tubulovillous adenoma\n\nOutput one question per line, nothing else."
+  },
+  "FX-G": {
+   "queries": [
+    "Describe the shape, size and spacing of the crypts or glands.",
+    "Describe the outline of the crypt lumens, and whether it differs between the base and the upper part of the crypts.",
+    "Describe the epithelial nuclei: their shape, size, position in the cell and how crowded they are.",
+    "Compare the nuclei at the surface of the epithelium with those at the base of the crypts.",
+    "Describe the goblet cells and mucin in the epithelium.",
+    "Are there finger-like projections lined by epithelium? If so, roughly what proportion of the tissue do they make up?"
+   ]
+  },
+  "check": {
+   "FX-L": [
+    {
+     "q": "What is the architecture of the glandular structures in the image?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the presence and distribution of nuclear atypia?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the pattern of cell proliferation and arrangement?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the presence of dysplastic changes or architectural distortion?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the composition of the lesion in terms of epithelial and stromal components?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the presence of vascular invasion or infiltration?",
+     "dx": [],
+     "letter": false
+    }
+   ],
+   "FX-G": [
+    {
+     "q": "Describe the shape, size and spacing of the crypts or glands.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the outline of the crypt lumens, and whether it differs between the base and the upper part of the crypts.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the epithelial nuclei: their shape, size, position in the cell and how crowded they are.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Compare the nuclei at the surface of the epithelium with those at the base of the crypts.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the goblet cells and mucin in the epithelium.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Are there finger-like projections lined by epithelium? If so, roughly what proportion of the tissue do they make up?",
+     "dx": [],
+     "letter": false
+    }
+   ]
+  }
+ },
+ "sicapv2": {
+  "FX-L": {
+   "queries": [
+    "What is the appearance of the nuclear atypia in the cells?",
+    "What is the pattern of cell arrangement and architecture?",
+    "Are there any areas of necrosis visible?",
+    "What is the degree of cytologic atypia observed?",
+    "Is there evidence of invasion into surrounding structures?",
+    "What is the presence or absence of intracellular mucin?"
+   ],
+   "raw": "What is the appearance of the nuclear atypia in the cells?  \nWhat is the pattern of cell arrangement and architecture?  \nAre there any areas of necrosis visible?  \nWhat is the degree of cytologic atypia observed?  \nIs there evidence of invasion into surrounding structures?  \nWhat is the presence or absence of intracellular mucin?",
+   "prompt": "You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.\n\nQuestion: This is an H&E-stained image of a prostate biopsy. What is the most likely diagnosis?\nChoices:\nA. Benign prostatic tissue\nB. Prostatic adenocarcinoma, Gleason pattern 3\nC. Prostatic adenocarcinoma, Gleason pattern 4\nD. Prostatic adenocarcinoma, Gleason pattern 5\n\nOutput one question per line, nothing else."
+  },
+  "FX-G": {
+   "queries": [
+    "Describe how the epithelial cells are arranged into structures.",
+    "Describe the size and shape of the glands and how they are spaced relative to each other and to the stroma.",
+    "Describe the cell layers lining the glands: is there one layer of cells, or a second flattened layer at the base?",
+    "Describe the nuclei: their size, the chromatin, and whether nucleoli are visible.",
+    "Describe what is inside the gland lumens, if anything.",
+    "Is there any area of dead cells or debris? If so, describe where it is."
+   ]
+  },
+  "check": {
+   "FX-L": [
+    {
+     "q": "What is the appearance of the nuclear atypia in the cells?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the pattern of cell arrangement and architecture?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Are there any areas of necrosis visible?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the degree of cytologic atypia observed?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Is there evidence of invasion into surrounding structures?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "What is the presence or absence of intracellular mucin?",
+     "dx": [],
+     "letter": false
+    }
+   ],
+   "FX-G": [
+    {
+     "q": "Describe how the epithelial cells are arranged into structures.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the size and shape of the glands and how they are spaced relative to each other and to the stroma.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the cell layers lining the glands: is there one layer of cells, or a second flattened layer at the base?",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe the nuclei: their size, the chromatin, and whether nucleoli are visible.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Describe what is inside the gland lumens, if anything.",
+     "dx": [],
+     "letter": false
+    },
+    {
+     "q": "Is there any area of dead cells or debris? If so, describe where it is.",
+     "dx": [],
+     "letter": false
+    }
+   ]
+  }
+ },
+ "_frozen": {
+  "date": "2026-10-27",
+  "by": "user approval in session",
+  "sha256_before_this_field": "0f269f6d14352840",
+  "note": "Never edited after freezing except to fix a logged defect. FX-L kept as generated (malignancy-tilted wording is not a defect)."
+ }
+}

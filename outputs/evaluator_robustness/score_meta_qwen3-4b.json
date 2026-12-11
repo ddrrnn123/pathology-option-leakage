@@ -1,0 +1,24 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "revision": null,
+ "letter_token_ids": {
+  "A": 32,
+  "B": 33,
+  "C": 34,
+  "D": 35
+ },
+ "letter_tokens": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "template_demo": "<|im_start|>user\nX<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+ "add_special_tokens": true,
+ "dtype": "torch.bfloat16",
+ "torch": "2.5.1+cu121",
+ "gpu": "NVIDIA L40S",
+ "n_prompts": 8798,
+ "seconds": 215,
+ "max_input_tokens": 271
+}

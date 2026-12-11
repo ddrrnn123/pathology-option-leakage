@@ -1,0 +1,6 @@
+# numpy is pinned: bootstrap_se_pvalues.csv is byte-identical only with numpy 2.5.3
+numpy==2.5.3
+pillow==12.3.0
+torch==2.5.1
+transformers==4.51.0
+accelerate==1.10.0

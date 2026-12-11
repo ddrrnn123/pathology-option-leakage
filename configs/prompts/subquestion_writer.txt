@@ -1,0 +1,7 @@
+You must decide between the choices below for a pathology image that you cannot see. An image analyst can see the image but will NOT be told the question or the choices. Write up to 6 short questions to ask the analyst about visible histological features that would help you decide. Do not mention any of the choices or any diagnosis by name.
+
+Question: {q}
+Choices:
+{c}
+
+Output one question per line, nothing else.

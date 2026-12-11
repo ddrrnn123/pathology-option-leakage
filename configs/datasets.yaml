@@ -1,0 +1,86 @@
+# Datasets, splits and cluster units. Item lists (image ID, label, cluster, source file) are in data/splits/*/manifest.json.
+# Cluster = the manifest field `slide` (the bootstrap resamples it); for N4 it is the patient ID, for N5/N6 the specimen.
+# Question: "This is an H&E-stained image of a {organ} biopsy. What is the most likely diagnosis?"
+
+# Where the prep scripts in src/core read each downloaded dataset: $DATA_ROOT/<folder> (default DATA_ROOT: data/raw)
+data_root_folders:
+  UniToPatho: UNITOPATHO
+  SICAPv2: SICAPv2_download/SICAPv2
+  LungHist700: LungHist700
+  CRC-HGD: CRC_HGD/extracted
+  Databiox: Databiox_IDC/extracted
+
+datasets:
+  d1:
+    name: UniToPatho-test
+    role: development
+    manifest: data/splits/confirm/unitopatho/manifest.json
+    organ: colorectal
+    classes: {NORM: Normal colonic mucosa, HP: Hyperplastic polyp, TA: Tubular adenoma, TVA: Tubulovillous adenoma}
+    images: 112 (28 per class)
+    cluster: slide (57)
+    source_split: UniToPatho test_wsi.txt
+    roi: 2048 px ROI -> best 1024 px block on a 5x5 grid (highest tissue fraction); HP 2 blocks per ROI
+    licence: CC BY 4.0
+  d2:
+    name: SICAPv2-test
+    role: development
+    manifest: data/splits/confirm/sicapv2/manifest.json
+    organ: prostate
+    classes: {NC: Benign prostatic tissue, G3: "Prostatic adenocarcinoma, Gleason pattern 3", G4: "Prostatic adenocarcinoma, Gleason pattern 4", G5: "Prostatic adenocarcinoma, Gleason pattern 5"}
+    images: 112 (28 per class)
+    cluster: slide (26)
+    source_split: SICAPv2 partition/Test, single-label patches only, native 512 px
+    licence: CC BY 4.0 (Mendeley Data 10.17632/9xxm58dvs3.2)
+  d3:
+    name: SICAPv2-train
+    role: development
+    manifest: data/splits/confirm_v2/sicapv2_d3/manifest.json
+    organ: prostate
+    classes: as d2
+    images: 112 (28 per class)
+    cluster: slide (83)
+    source_split: SICAPv2 partition/Test/Train.xlsx (training slides)
+    licence: CC BY 4.0
+  n4:
+    name: LungHist700
+    role: development
+    manifest: data/splits/confirm_v3/n4/manifest.json
+    organ: lung
+    classes: {aca_bd: Well-differentiated adenocarcinoma, aca_pd: Poorly differentiated adenocarcinoma, scc_bd: Well-differentiated squamous cell carcinoma, scc_pd: Poorly differentiated squamous cell carcinoma}
+    images: 160 (40 per class)
+    cluster: patient (32; data/data.csv patient_id)
+    licence: CC BY 4.0 (figshare 25459174)
+  n1:
+    name: UniToPatho-train
+    role: development, uninformative (option-aware agent accuracy < 0.65); reported as "no harm" only
+    manifest: data/splits/confirm_v3/n1/manifest.json
+    organ: colorectal
+    classes: {TA-LG: Tubular adenoma with low-grade dysplasia, TA-HG: Tubular adenoma with high-grade dysplasia, TVA-LG: Tubulovillous adenoma with low-grade dysplasia, TVA-HG: Tubulovillous adenoma with high-grade dysplasia}
+    images: 160 (40 per class)
+    cluster: slide (91)
+    source_split: UniToPatho train_wsi.txt, pilot ROIs excluded
+    licence: CC BY 4.0
+  n5:
+    name: CRC-HGD
+    role: held-out test (T1)
+    manifest: data/splits/test_v4/n5/manifest.json
+    organ: colorectal
+    classes: {G1: Well-differentiated adenocarcinoma, G2: Moderately differentiated adenocarcinoma, G3: Poorly differentiated adenocarcinoma}
+    images: 120 (40 per class), 10x
+    cluster: specimen (87)
+    licence: CC BY-NC-ND 4.0 for the version used (Mendeley yfp5sfj47m v4); the latest version (v5) is CC BY-NC 4.0
+  n6:
+    name: Databiox
+    role: held-out test (T2), uninformative (agent accuracy 0.529)
+    manifest: data/splits/test_v4/n6/manifest.json
+    organ: breast
+    classes: {G1: "Invasive ductal carcinoma, Nottingham grade 1", G2: "Invasive ductal carcinoma, Nottingham grade 2", G3: "Invasive ductal carcinoma, Nottingham grade 3"}
+    images: 120 (40 per class), 20x
+    cluster: specimen (113)
+    licence: CC BY-NC-ND 4.0 for the version used (Mendeley w7jjcx7gj6 v2); the latest version (v3) is CC BY-NC 4.0
+
+question_versions: >-
+  Per image 2(K-1)+2 two-option questions: truth paired with each distractor in both orders, plus one pair without
+  the truth (both orders; rotates across images on the dev sets). 8 versions per image on dev (K=4), 6 on test (K=3).
+fixed_subquestions: data/splits/{confirm_v2,confirm_v3,test_v4}/fx_sets.json (frozen; hashes in Appendix E)
